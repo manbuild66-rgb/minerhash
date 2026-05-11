@@ -1,0 +1,18 @@
+{
+  "name": "hash256-miner",
+  "version": "1.0.0",
+  "description": "Mining bot untuk $HASH token — hash256.org",
+  "main": "miner.js",
+  "scripts": {
+    "start": "node miner.js",
+    "pm2": "pm2 start miner.js --name hash256-miner --restart-delay=5000",
+    "pm2-log": "pm2 logs hash256-miner",
+    "pm2-stop": "pm2 stop hash256-miner"
+  },
+  "dependencies": {
+    "ethers": "^6.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
